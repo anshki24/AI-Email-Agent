@@ -1,0 +1,12 @@
+streamlit
+pandas
+openpyxl
+python-dotenv
+requests
+openai
+google-genai
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+sqlalchemy
+apscheduler
